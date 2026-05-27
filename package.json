@@ -1,0 +1,18 @@
+{
+  "name": "cg-parametric-curves",
+  "version": "1.0.0",
+  "description": "CG課題1: 3次ベジェ / Catmull-Rom / κ-Curves の自前実装と比較 (three.js)",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
